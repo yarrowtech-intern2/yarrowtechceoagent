@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yarrowtech — Software products &amp; engineering services</title>
+  <meta name="description" content="Yarrowtech designs, builds and scales digital products — from our own SaaS platforms to custom software, cloud and AI solutions for ambitious teams.">
+  <meta name="theme-color" content="#FAF8F5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23B87333'/%3E%3Cpath d='M10 9l6 7 6-7M16 16v8' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('yt-theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))d.classList.add('dark')}catch(e){}})();</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tw-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top" class="bg-bg font-sans text-fg antialiased">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="page-transition" aria-hidden="true">
+    <div class="pt-panel pt-panel--ink"></div>
+    <div class="pt-panel pt-panel--copper"><span class="pt-label">yarrow<em>tech</em></span></div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header fixed inset-x-0 top-0 z-50" data-header>
+    <div class="wrap flex items-center justify-between gap-4 py-4">
+      <a href="index.html" class="flex items-center gap-3" aria-label="Yarrowtech — home">
+        <!-- LOGO PLACEHOLDER: replace this mark with the final brand logo -->
+        <span class="logo-mark grid h-10 w-10 place-items-center rounded-full border border-dashed border-copper-500 text-copper-500" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4l7 8 7-8M12 12v8"/></svg>
+        </span>
+        <span class="text-lg font-semibold tracking-tight">yarrowtech</span>
+      </a>
+      <nav aria-label="Primary" class="hidden lg:block">
+        <ul class="flex items-center gap-1 text-[0.95rem] font-medium">
+          <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="careers.html" class="nav-link">Careers</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+          <svg class="sun h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn-primary hidden sm:inline-flex" data-magnetic="0.25">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+        <button type="button" class="icon-btn lg:hidden" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span class="menu-lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu lg:hidden" aria-hidden="true">
+    <div class="wrap flex h-full flex-col justify-between pb-10 pt-28">
+      <nav aria-label="Mobile">
+        <ul>
+          <li class="overflow-hidden"><a href="index.html" class="mobile-link" data-menu-item aria-current="page"><span class="mobile-num">01</span>Home</a></li>
+          <li class="overflow-hidden"><a href="about.html" class="mobile-link" data-menu-item><span class="mobile-num">02</span>About</a></li>
+          <li class="overflow-hidden"><a href="services.html" class="mobile-link" data-menu-item><span class="mobile-num">03</span>Services</a></li>
+          <li class="overflow-hidden"><a href="products.html" class="mobile-link" data-menu-item><span class="mobile-num">04</span>Products</a></li>
+          <li class="overflow-hidden"><a href="careers.html" class="mobile-link" data-menu-item><span class="mobile-num">05</span>Careers</a></li>
+          <li class="overflow-hidden"><a href="contact.html" class="mobile-link" data-menu-item><span class="mobile-num">06</span>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="flex flex-wrap items-end justify-between gap-6 border-t border-line pt-6">
+        <div>
+          <p class="text-sm text-muted">Say hello</p>
+          <a href="mailto:hello@yarrowtech.com" class="text-lg font-medium">hello@yarrowtech.com</a>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <!-- ============ HERO ============ -->
+    <section class="relative isolate flex min-h-[100svh] flex-col overflow-hidden" data-hero aria-labelledby="hero-title">
+      <canvas class="absolute inset-0 -z-10" data-hero-canvas aria-hidden="true"></canvas>
+      <div class="hero-spotlight -z-10" aria-hidden="true"></div>
+      <div class="hero-glow -z-20 -right-40 -top-40 h-[36rem] w-[36rem]" aria-hidden="true"></div>
+
+      <div class="wrap flex flex-1 flex-col justify-center pb-10 pt-32 sm:pt-36">
+        <div class="mb-8 flex flex-wrap items-center gap-3 sm:mb-10" data-hero-fade>
+          <span class="status-pill"><span class="pulse-dot" aria-hidden="true"></span>Now booking projects for Q1 2027</span>
+          <span class="eyebrow hidden sm:inline-flex">Product studio · Engineering partner</span>
+        </div>
+
+        <h1 id="hero-title" class="display-xl">
+          <span class="sr-only">We engineer software, platforms and products that matter.</span>
+          <span aria-hidden="true">
+            <span class="line-mask" data-depth="0.5"><span data-hero-line>We engineer</span></span>
+            <span class="line-mask md:pl-[12vw]" data-depth="1.3"><span data-hero-line><span class="serif-accent rotator" data-rotator data-words="software,platforms,products,futures">software</span></span></span>
+            <span class="line-mask" data-depth="0.85"><span data-hero-line>that matters<span class="text-copper-500">.</span></span></span>
+          </span>
+        </h1>
+
+        <div class="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-12 lg:items-end">
+          <p class="lead max-w-xl lg:col-span-5" data-hero-fade>
+            Yarrowtech designs, builds and scales digital products — from our own SaaS platforms to custom software, cloud and AI solutions for teams that refuse to stand still.
+          </p>
+          <div class="flex flex-wrap gap-3 lg:col-span-4" data-hero-fade>
+            <a href="products.html" class="btn btn-primary" data-magnetic data-cursor="Explore">Explore products <span class="arrow" aria-hidden="true">→</span></a>
+            <a href="services.html" class="btn btn-ghost" data-magnetic>Our services</a>
+          </div>
+          <div class="hidden lg:col-span-3 lg:flex lg:justify-end">
+            <a href="#intro" class="relative grid h-32 w-32 place-items-center text-fg" data-magnetic="0.5" data-hero-scale aria-label="Scroll to introduction">
+              <svg viewBox="0 0 100 100" class="spin-slow absolute inset-0 h-full w-full" aria-hidden="true">
+                <defs><path id="badgeCircle" d="M50,50 m-39,0 a39,39 0 1,1 78,0 a39,39 0 1,1 -78,0"/></defs>
+                <text font-size="8.4" letter-spacing="2.6" fill="currentColor" font-family="JetBrains Mono, monospace"><textPath href="#badgeCircle">SCROLL TO EXPLORE · YARROWTECH · </textPath></text>
+              </svg>
+              <span class="grid h-12 w-12 place-items-center rounded-full bg-copper-600 text-white">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap flex items-center justify-between border-t border-line py-4 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-muted" data-hero-fade>
+        <span>Est. 2016</span>
+        <span class="hidden sm:inline" data-coords aria-hidden="true">X 0000 · Y 0000</span>
+        <span>Move your cursor ↗</span>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <section aria-label="Capabilities" class="border-b border-line py-6 sm:py-8">
+      <div class="marquee" data-marquee data-speed="36">
+        <div class="marquee__track">
+          <ul class="marquee__group">
+            <li class="marquee__item">Product Engineering<svg class="marquee__star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+            <li class="marquee__item is-outline">Cloud &amp; DevOps<svg class="marquee__star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+            <li class="marquee__item">Data &amp; AI<svg class="marquee__star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+            <li class="marquee__item is-outline">UX &amp; Product Design<svg class="marquee__star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+            <li class="marquee__item">SaaS Platforms<svg class="marquee__star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+          </ul>
+          <ul class="marquee__group" aria-hidden="true">
+            <li class="marquee__item">Product Engineering<svg class="marquee__star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+            <li class="marquee__item is-outline">Cloud &amp; DevOps<svg class="marquee__star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+            <li class="marquee__item">Data &amp; AI<svg class="marquee__star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+            <li class="marquee__item is-outline">UX &amp; Product Design<svg class="marquee__star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+            <li class="marquee__item">SaaS Platforms<svg class="marquee__star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section id="intro" class="py-24 sm:py-36" aria-labelledby="intro-title">
+      <div class="wrap">
+        <div class="grid gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-3">
+            <p class="eyebrow" id="intro-title">(01) Who we are</p>
+          </div>
+          <div class="lg:col-span-9">
+            <p class="text-[clamp(1.75rem,4.2vw,3.9rem)] font-medium leading-[1.08] tracking-[-0.035em]" data-scrub-text>
+              Yarrowtech is a technology company that <span class="serif-accent">designs, builds and scales</span> software people rely on every day. We pair our own product platforms with hands-on engineering services — so ideas move from whiteboard to production, and keep getting better after launch.
+            </p>
+            <div class="mt-12 flex flex-wrap items-center gap-6" data-reveal>
+              <a href="about.html" class="btn btn-ghost" data-magnetic>Our story <span class="arrow" aria-hidden="true">→</span></a>
+              <p class="max-w-sm text-muted">One team across strategy, design, engineering and support — accountable from day one to day one thousand.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-20 grid gap-4 sm:mt-28 md:grid-cols-12">
+          <figure class="media aspect-[4/3] md:col-span-7 md:aspect-auto md:h-[34rem]" data-reveal-img>
+            <img data-parallax="8" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80" alt="Yarrowtech team collaborating around laptops in a bright studio">
+          </figure>
+          <div class="flex flex-col gap-4 md:col-span-5">
+            <figure class="media aspect-[4/3] md:aspect-auto md:h-[20rem]" data-reveal-img>
+              <img data-parallax="8" src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=80" alt="Close-up of a laptop keyboard glowing in a dark workspace">
+            </figure>
+            <div class="flex flex-1 flex-col justify-between rounded-[1.25rem] bg-ink p-8 text-paper" data-reveal>
+              <p class="font-mono text-xs uppercase tracking-[0.14em] text-copper-300">Our promise</p>
+              <p class="mt-6 text-2xl font-medium leading-tight tracking-tight sm:text-3xl">“Ship early, measure honestly, and never leave a client with code they can’t own.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section aria-label="Yarrowtech in numbers" class="pb-24 sm:pb-36">
+      <div class="wrap">
+        <dl class="grid grid-cols-2 gap-px overflow-hidden rounded-[1.5rem] border border-line bg-line lg:grid-cols-4">
+          <div class="flex flex-col-reverse gap-6 bg-bg p-6 sm:p-10">
+            <dt class="text-muted">Products shipped for clients and ourselves</dt>
+            <dd class="stat-num"><span data-count="140">140</span><span class="text-copper-500">+</span></dd>
+          </div>
+          <div class="flex flex-col-reverse gap-6 bg-bg p-6 sm:p-10">
+            <dt class="text-muted">Years building software, since 2016</dt>
+            <dd class="stat-num"><span data-count="10">10</span></dd>
+          </div>
+          <div class="flex flex-col-reverse gap-6 bg-bg p-6 sm:p-10">
+            <dt class="text-muted">Engineers, designers and strategists</dt>
+            <dd class="stat-num"><span data-count="60">60</span><span class="text-copper-500">+</span></dd>
+          </div>
+          <div class="flex flex-col-reverse gap-6 bg-bg p-6 sm:p-10">
+            <dt class="text-muted">Clients who return for a second project</dt>
+            <dd class="stat-num"><span data-count="94">94</span><span class="text-copper-500">%</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="pb-24 sm:pb-36" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="mb-12 flex flex-wrap items-end justify-between gap-8 sm:mb-16">
+          <div>
+            <p class="eyebrow">(02) What we do</p>
+            <h2 id="services-title" class="display-lg mt-6" data-split>Services <span class="serif-accent">that ship</span></h2>
+          </div>
+          <a href="services.html" class="btn btn-ghost" data-magnetic>All services <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+
+        <ul class="border-b border-line">
+          <li>
+            <a href="services.html#strategy" class="service-row grid grid-cols-[auto_1fr_auto] items-center gap-4 px-2 py-7 sm:gap-8 sm:px-6 sm:py-9" data-hover-img="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80">
+              <span class="row-muted font-mono text-sm text-muted">01</span>
+              <span class="row-title block">
+                <span class="block text-[clamp(1.6rem,4vw,3.5rem)] font-semibold leading-none tracking-[-0.04em]">Product Strategy &amp; Design</span>
+                <span class="row-muted mt-2 block text-sm text-muted">Discovery, research, UX, UI and design systems</span>
+              </span>
+              <span class="row-arrow icon-btn" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="services.html#engineering" class="service-row grid grid-cols-[auto_1fr_auto] items-center gap-4 px-2 py-7 sm:gap-8 sm:px-6 sm:py-9" data-hover-img="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80">
+              <span class="row-muted font-mono text-sm text-muted">02</span>
+              <span class="row-title block">
+                <span class="block text-[clamp(1.6rem,4vw,3.5rem)] font-semibold leading-none tracking-[-0.04em]">Web &amp; Mobile Engineering</span>
+                <span class="row-muted mt-2 block text-sm text-muted">Web apps, iOS &amp; Android, APIs and platforms</span>
+              </span>
+              <span class="row-arrow icon-btn" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="services.html#cloud" class="service-row grid grid-cols-[auto_1fr_auto] items-center gap-4 px-2 py-7 sm:gap-8 sm:px-6 sm:py-9" data-hover-img="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80">
+              <span class="row-muted font-mono text-sm text-muted">03</span>
+              <span class="row-title block">
+                <span class="block text-[clamp(1.6rem,4vw,3.5rem)] font-semibold leading-none tracking-[-0.04em]">Cloud &amp; DevOps</span>
+                <span class="row-muted mt-2 block text-sm text-muted">Architecture, migration, CI/CD and observability</span>
+              </span>
+              <span class="row-arrow icon-btn" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="services.html#data-ai" class="service-row grid grid-cols-[auto_1fr_auto] items-center gap-4 px-2 py-7 sm:gap-8 sm:px-6 sm:py-9" data-hover-img="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80">
+              <span class="row-muted font-mono text-sm text-muted">04</span>
+              <span class="row-title block">
+                <span class="block text-[clamp(1.6rem,4vw,3.5rem)] font-semibold leading-none tracking-[-0.04em]">Data &amp; AI</span>
+                <span class="row-muted mt-2 block text-sm text-muted">Analytics, ML models and practical AI assistants</span>
+              </span>
+              <span class="row-arrow icon-btn" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="services.html#integrations" class="service-row grid grid-cols-[auto_1fr_auto] items-center gap-4 px-2 py-7 sm:gap-8 sm:px-6 sm:py-9" data-hover-img="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80">
+              <span class="row-muted font-mono text-sm text-muted">05</span>
+              <span class="row-title block">
+                <span class="block text-[clamp(1.6rem,4vw,3.5rem)] font-semibold leading-none tracking-[-0.04em]">Enterprise Integrations</span>
+                <span class="row-muted mt-2 block text-sm text-muted">ERP, CRM, payments and legacy modernisation</span>
+              </span>
+              <span class="row-arrow icon-btn" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a href="services.html#support" class="service-row grid grid-cols-[auto_1fr_auto] items-center gap-4 px-2 py-7 sm:gap-8 sm:px-6 sm:py-9" data-hover-img="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=80">
+              <span class="row-muted font-mono text-sm text-muted">06</span>
+              <span class="row-title block">
+                <span class="block text-[clamp(1.6rem,4vw,3.5rem)] font-semibold leading-none tracking-[-0.04em]">Support &amp; Growth</span>
+                <span class="row-muted mt-2 block text-sm text-muted">SLAs, maintenance, optimisation and scaling</span>
+              </span>
+              <span class="row-arrow icon-btn" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS (pinned horizontal scroll on desktop) ============ -->
+    <section class="relative overflow-hidden bg-ink py-24 text-paper lg:flex lg:h-screen lg:flex-col lg:justify-center lg:py-0" data-hscroll aria-labelledby="products-title">
+      <div class="wrap mb-12 flex flex-wrap items-end justify-between gap-6 lg:mb-14">
+        <div>
+          <p class="eyebrow !text-[#A8A29B]">(03) Our products</p>
+          <h2 id="products-title" class="display-lg mt-6" data-split>Built in-house, <span class="serif-accent">trusted daily</span></h2>
+        </div>
+        <a href="products.html" class="btn border border-white/20 text-paper hover:border-copper-400 hover:text-copper-300" data-magnetic>View all products <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="wrap lg:max-w-none lg:px-0">
+        <div class="grid gap-5 sm:grid-cols-2 lg:flex lg:w-max lg:gap-6 lg:pl-[max(3rem,calc((100vw_-_1600px)/2_+_3rem))] lg:pr-[3rem]" data-hscroll-track>
+          <a href="products.html#campus" class="group block lg:w-[32rem]" data-cursor="View">
+            <div class="media tone aspect-[4/3] !rounded-[1.25rem] !bg-white/5">
+              <img class="zoom" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80" alt="Graduates celebrating on a university campus" loading="lazy">
+            </div>
+            <div class="mt-5 flex items-start justify-between gap-4">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-[0.14em] text-copper-300">Education</p>
+                <h3 class="mt-2 text-3xl font-semibold tracking-tight">Yarrow Campus</h3>
+                <p class="mt-2 max-w-sm text-[#A8A29B]">School and college management — admissions, fees, attendance and parent communication in one place.</p>
+              </div>
+              <span class="mt-1 text-2xl text-copper-400 transition-transform duration-500 group-hover:rotate-45" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a href="products.html#ledger" class="group block lg:w-[32rem]" data-cursor="View">
+            <div class="media tone aspect-[4/3] !rounded-[1.25rem] !bg-white/5">
+              <img class="zoom" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1000&q=80" alt="Financial documents and a calculator on a desk" loading="lazy">
+            </div>
+            <div class="mt-5 flex items-start justify-between gap-4">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-[0.14em] text-copper-300">Finance</p>
+                <h3 class="mt-2 text-3xl font-semibold tracking-tight">Yarrow Ledger</h3>
+                <p class="mt-2 max-w-sm text-[#A8A29B]">Invoicing, expenses and GST-ready reporting for growing businesses that have outgrown spreadsheets.</p>
+              </div>
+              <span class="mt-1 text-2xl text-copper-400 transition-transform duration-500 group-hover:rotate-45" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a href="products.html#pulse" class="group block lg:w-[32rem]" data-cursor="View">
+            <div class="media tone aspect-[4/3] !rounded-[1.25rem] !bg-white/5">
+              <img class="zoom" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80" alt="Analytics dashboard with charts on a laptop screen" loading="lazy">
+            </div>
+            <div class="mt-5 flex items-start justify-between gap-4">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-[0.14em] text-copper-300">Analytics</p>
+                <h3 class="mt-2 text-3xl font-semibold tracking-tight">Yarrow Pulse</h3>
+                <p class="mt-2 max-w-sm text-[#A8A29B]">Live dashboards and AI-written insights that turn scattered data into decisions your team can act on.</p>
+              </div>
+              <span class="mt-1 text-2xl text-copper-400 transition-transform duration-500 group-hover:rotate-45" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a href="products.html#desk" class="group block lg:w-[32rem]" data-cursor="View">
+            <div class="media tone aspect-[4/3] !rounded-[1.25rem] !bg-white/5">
+              <img class="zoom" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80" alt="Modern open-plan office with natural light" loading="lazy">
+            </div>
+            <div class="mt-5 flex items-start justify-between gap-4">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-[0.14em] text-copper-300">Operations</p>
+                <h3 class="mt-2 text-3xl font-semibold tracking-tight">Yarrow Desk</h3>
+                <p class="mt-2 max-w-sm text-[#A8A29B]">Omnichannel helpdesk with ticketing, SLAs and a self-service knowledge base your customers will actually use.</p>
+              </div>
+              <span class="mt-1 text-2xl text-copper-400 transition-transform duration-500 group-hover:rotate-45" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="wrap mt-12 hidden lg:block" aria-hidden="true">
+        <div class="h-px w-full bg-white/15"><div class="h-px w-full origin-left scale-x-0 bg-copper-500" data-hscroll-bar></div></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="py-24 sm:py-36" aria-labelledby="process-title">
+      <div class="wrap grid gap-14 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <div class="lg:sticky lg:top-32">
+            <p class="eyebrow">(04) How we work</p>
+            <h2 id="process-title" class="display-md mt-6" data-split>From first call to <span class="serif-accent">full scale</span></h2>
+            <p class="lead mt-6 max-w-md" data-reveal>A transparent, four-stage process with weekly demos, shared roadmaps and no surprises on the invoice.</p>
+          </div>
+        </div>
+        <ol class="relative space-y-6 lg:col-span-7">
+          <li class="card p-8 sm:p-10" data-reveal>
+            <div class="flex items-baseline justify-between gap-6">
+              <h3 class="text-3xl font-semibold tracking-tight sm:text-4xl">Discover</h3>
+              <span class="font-mono text-sm text-accent">Week 1–2</span>
+            </div>
+            <p class="mt-4 text-muted">Workshops with your stakeholders and users to map goals, constraints and the smallest release that proves value.</p>
+          </li>
+          <li class="card p-8 sm:p-10" data-reveal>
+            <div class="flex items-baseline justify-between gap-6">
+              <h3 class="text-3xl font-semibold tracking-tight sm:text-4xl">Design</h3>
+              <span class="font-mono text-sm text-accent">Week 2–5</span>
+            </div>
+            <p class="mt-4 text-muted">Clickable prototypes tested with real users, a design system that scales, and an architecture plan you can review line by line.</p>
+          </li>
+          <li class="card p-8 sm:p-10" data-reveal>
+            <div class="flex items-baseline justify-between gap-6">
+              <h3 class="text-3xl font-semibold tracking-tight sm:text-4xl">Build</h3>
+              <span class="font-mono text-sm text-accent">2-week sprints</span>
+            </div>
+            <p class="mt-4 text-muted">Cross-functional squads ship working software every sprint, with automated testing, code reviews and staging environments you can click through.</p>
+          </li>
+          <li class="card p-8 sm:p-10" data-reveal>
+            <div class="flex items-baseline justify-between gap-6">
+              <h3 class="text-3xl font-semibold tracking-tight sm:text-4xl">Scale</h3>
+              <span class="font-mono text-sm text-accent">Ongoing</span>
+            </div>
+            <p class="mt-4 text-muted">Launch support, monitoring and a growth roadmap — plus clean handover documentation if your in-house team takes the wheel.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ INDUSTRIES ============ -->
+    <section class="border-y border-line py-20 sm:py-28" aria-labelledby="industries-title">
+      <div class="wrap grid gap-10 lg:grid-cols-12 lg:items-center">
+        <div class="lg:col-span-4">
+          <p class="eyebrow">(05) Industries</p>
+          <h2 id="industries-title" class="display-sm mt-6" data-split>Sectors we know <span class="serif-accent">inside out</span></h2>
+        </div>
+        <ul class="flex flex-wrap gap-3 lg:col-span-8" data-reveal>
+          <li class="chip !px-5 !py-3 !text-base">Education</li>
+          <li class="chip !px-5 !py-3 !text-base">Fintech &amp; Banking</li>
+          <li class="chip !px-5 !py-3 !text-base">Healthcare</li>
+          <li class="chip !px-5 !py-3 !text-base">Retail &amp; E-commerce</li>
+          <li class="chip !px-5 !py-3 !text-base">Logistics</li>
+          <li class="chip !px-5 !py-3 !text-base">Manufacturing</li>
+          <li class="chip !px-5 !py-3 !text-base">Public Sector</li>
+          <li class="chip !px-5 !py-3 !text-base">Media &amp; Publishing</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="py-24 sm:py-36" aria-labelledby="quotes-title" data-quotes>
+      <div class="wrap">
+        <div class="flex flex-wrap items-center justify-between gap-6">
+          <p class="eyebrow" id="quotes-title">(06) Client voices</p>
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-sm text-muted" data-quote-count aria-live="polite">01 / 03</span>
+            <button type="button" class="icon-btn" data-quote-prev aria-label="Previous testimonial">←</button>
+            <button type="button" class="icon-btn" data-quote-next aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+
+        <div class="mt-12 min-h-[22rem] sm:min-h-[20rem]">
+          <figure data-quote>
+            <blockquote class="text-[clamp(1.8rem,4.4vw,4rem)] font-medium leading-[1.08] tracking-[-0.035em]">
+              “Yarrowtech rebuilt our admissions and fee system in eleven weeks. Parents stopped queuing, and our office team got <span class="serif-accent">two days a week</span> back.”
+            </blockquote>
+            <figcaption class="mt-10 flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80" alt="" class="h-14 w-14 rounded-full object-cover">
+              <span><span class="block font-semibold">Ananya Rao</span><span class="text-sm text-muted">Director of Operations, Northfield Schools Group</span></span>
+            </figcaption>
+          </figure>
+          <figure data-quote hidden>
+            <blockquote class="text-[clamp(1.8rem,4.4vw,4rem)] font-medium leading-[1.08] tracking-[-0.035em]">
+              “They think like product owners, not contractors. Our cloud bill dropped by a third and releases went from monthly to <span class="serif-accent">daily</span>.”
+            </blockquote>
+            <figcaption class="mt-10 flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="" class="h-14 w-14 rounded-full object-cover">
+              <span><span class="block font-semibold">Daniel Mercer</span><span class="text-sm text-muted">CTO, Brightline Logistics</span></span>
+            </figcaption>
+          </figure>
+          <figure data-quote hidden>
+            <blockquote class="text-[clamp(1.8rem,4.4vw,4rem)] font-medium leading-[1.08] tracking-[-0.035em]">
+              “Pulse gave our leadership one source of truth. The AI summaries alone save every regional manager <span class="serif-accent">hours each week</span>.”
+            </blockquote>
+            <figcaption class="mt-10 flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=160&q=80" alt="" class="h-14 w-14 rounded-full object-cover">
+              <span><span class="block font-semibold">Priya Menon</span><span class="text-sm text-muted">Head of Strategy, Arclight Retail</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative overflow-hidden border-t border-line">
+    <div class="wrap pt-20 sm:pt-28">
+      <div class="grid gap-14 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <p class="eyebrow">Have a project in mind?</p>
+          <a href="contact.html" class="footer-cta display-lg mt-6 inline-block" data-cursor="Say hi">Let’s build <span class="serif-accent">what’s next</span> <span class="footer-cta__arrow" aria-hidden="true">↗</span></a>
+          <p class="mt-8"><a href="mailto:hello@yarrowtech.com" class="link-underline text-lg sm:text-xl">hello@yarrowtech.com</a></p>
+        </div>
+        <div class="grid grid-cols-2 gap-10 text-[0.95rem] sm:grid-cols-3 lg:col-span-5 lg:pt-4">
+          <div>
+            <h2 class="footer-heading">Company</h2>
+            <ul class="footer-list">
+              <li><a href="about.html">About</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Offerings</h2>
+            <ul class="footer-list">
+              <li><a href="services.html">Services</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="products.html#campus">Yarrow Campus</a></li>
+              <li><a href="products.html#pulse">Yarrow Pulse</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Follow</h2>
+            <ul class="footer-list">
+              <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="footer-wordmark mt-20 sm:mt-28" aria-hidden="true">yarrowtech</p>
+      <div class="flex flex-col gap-4 border-t border-line py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+        <p>© <span data-year>2026</span> Yarrowtech. All rights reserved.</p>
+        <ul class="flex flex-wrap gap-x-6 gap-y-2">
+          <li><a href="privacy.html" class="link-underline">Privacy Policy</a></li>
+          <li><a href="terms.html" class="link-underline">Terms of Service</a></li>
+          <li><a href="#top" class="link-underline">Back to top ↑</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

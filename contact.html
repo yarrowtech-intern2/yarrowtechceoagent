@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Yarrowtech</title>
+  <meta name="description" content="Start a project, request a product demo or just say hello. Yarrowtech replies to every message within one business day.">
+  <meta name="theme-color" content="#FAF8F5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23B87333'/%3E%3Cpath d='M10 9l6 7 6-7M16 16v8' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('yt-theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))d.classList.add('dark')}catch(e){}})();</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tw-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top" class="bg-bg font-sans text-fg antialiased">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="page-transition" aria-hidden="true">
+    <div class="pt-panel pt-panel--ink"></div>
+    <div class="pt-panel pt-panel--copper"><span class="pt-label">yarrow<em>tech</em></span></div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header fixed inset-x-0 top-0 z-50" data-header>
+    <div class="wrap flex items-center justify-between gap-4 py-4">
+      <a href="index.html" class="flex items-center gap-3" aria-label="Yarrowtech — home">
+        <!-- LOGO PLACEHOLDER: replace this mark with the final brand logo -->
+        <span class="logo-mark grid h-10 w-10 place-items-center rounded-full border border-dashed border-copper-500 text-copper-500" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4l7 8 7-8M12 12v8"/></svg>
+        </span>
+        <span class="text-lg font-semibold tracking-tight">yarrowtech</span>
+      </a>
+      <nav aria-label="Primary" class="hidden lg:block">
+        <ul class="flex items-center gap-1 text-[0.95rem] font-medium">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="careers.html" class="nav-link">Careers</a></li>
+          <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+          <svg class="sun h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn-primary hidden sm:inline-flex" data-magnetic="0.25">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+        <button type="button" class="icon-btn lg:hidden" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span class="menu-lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu lg:hidden" aria-hidden="true">
+    <div class="wrap flex h-full flex-col justify-between pb-10 pt-28">
+      <nav aria-label="Mobile">
+        <ul>
+          <li class="overflow-hidden"><a href="index.html" class="mobile-link" data-menu-item><span class="mobile-num">01</span>Home</a></li>
+          <li class="overflow-hidden"><a href="about.html" class="mobile-link" data-menu-item><span class="mobile-num">02</span>About</a></li>
+          <li class="overflow-hidden"><a href="services.html" class="mobile-link" data-menu-item><span class="mobile-num">03</span>Services</a></li>
+          <li class="overflow-hidden"><a href="products.html" class="mobile-link" data-menu-item><span class="mobile-num">04</span>Products</a></li>
+          <li class="overflow-hidden"><a href="careers.html" class="mobile-link" data-menu-item><span class="mobile-num">05</span>Careers</a></li>
+          <li class="overflow-hidden"><a href="contact.html" class="mobile-link" data-menu-item aria-current="page"><span class="mobile-num">06</span>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="flex flex-wrap items-end justify-between gap-6 border-t border-line pt-6">
+        <div>
+          <p class="text-sm text-muted">Say hello</p>
+          <a href="mailto:hello@yarrowtech.com" class="text-lg font-medium">hello@yarrowtech.com</a>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <!-- ============ PAGE HERO ============ -->
+    <section class="relative isolate overflow-hidden pb-12 pt-40 sm:pb-16 sm:pt-48" data-page-hero aria-labelledby="page-title">
+      <div class="hero-glow -z-10 -right-40 -top-40 h-[34rem] w-[34rem]" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>Contact</p>
+        <h1 id="page-title" class="display-xl mt-8" data-split="hero">Let’s <span class="serif-accent">talk.</span></h1>
+        <p class="lead mt-10 max-w-2xl" data-reveal>Tell us about your project, ask for a product demo or just say hello. A real person replies to every message within one business day.</p>
+      </div>
+    </section>
+
+    <!-- ============ FORM + INFO ============ -->
+    <section class="pb-24 sm:pb-36" aria-label="Contact form and details">
+      <div class="wrap grid gap-16 border-t border-line pt-16 lg:grid-cols-12">
+        <div class="lg:col-span-7" data-reveal>
+          <form class="space-y-8" novalidate data-contact-form aria-describedby="form-note">
+            <div class="grid gap-8 sm:grid-cols-2">
+              <div>
+                <label for="name" class="field-label">Your name *</label>
+                <input id="name" name="name" type="text" class="field" autocomplete="name" placeholder="Jane Doe" required data-msg="Please tell us your name." aria-describedby="err-name">
+                <p id="err-name" class="field-error" data-error-for="name" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="email" class="field-label">Work email *</label>
+                <input id="email" name="email" type="email" class="field" autocomplete="email" placeholder="jane@company.com" required data-msg="Please enter your email address." aria-describedby="err-email">
+                <p id="err-email" class="field-error" data-error-for="email" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="company" class="field-label">Company</label>
+                <input id="company" name="company" type="text" class="field" autocomplete="organization" placeholder="Company or school name">
+              </div>
+              <div>
+                <label for="interest" class="field-label">I’m interested in *</label>
+                <select id="interest" name="interest" class="field" required data-msg="Please choose what you’re interested in." aria-describedby="err-interest">
+                  <option value="">Select an option</option>
+                  <optgroup label="Services">
+                    <option value="Custom software project">Custom software project</option>
+                    <option value="Dedicated team">Dedicated team</option>
+                    <option value="Cloud & DevOps">Cloud &amp; DevOps</option>
+                    <option value="Data & AI">Data &amp; AI</option>
+                    <option value="Support & maintenance">Support &amp; maintenance</option>
+                  </optgroup>
+                  <optgroup label="Products">
+                    <option value="Yarrow Campus">Yarrow Campus demo</option>
+                    <option value="Yarrow Ledger">Yarrow Ledger demo</option>
+                    <option value="Yarrow Pulse">Yarrow Pulse demo</option>
+                    <option value="Yarrow Desk">Yarrow Desk demo</option>
+                    <option value="Yarrow Flow early access">Yarrow Flow early access</option>
+                  </optgroup>
+                  <option value="Something else">Something else</option>
+                </select>
+                <p id="err-interest" class="field-error" data-error-for="interest" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <fieldset>
+              <legend class="field-label">Estimated budget</legend>
+              <div class="mt-3 flex flex-wrap gap-2">
+                <label class="pill-option relative"><input type="radio" name="budget" value="Under $10k"><span>Under $10k</span></label>
+                <label class="pill-option relative"><input type="radio" name="budget" value="$10k–$50k"><span>$10k–$50k</span></label>
+                <label class="pill-option relative"><input type="radio" name="budget" value="$50k–$150k"><span>$50k–$150k</span></label>
+                <label class="pill-option relative"><input type="radio" name="budget" value="$150k+"><span>$150k+</span></label>
+                <label class="pill-option relative"><input type="radio" name="budget" value="Not sure yet" checked><span>Not sure yet</span></label>
+              </div>
+            </fieldset>
+
+            <div>
+              <label for="message" class="field-label">Tell us about it *</label>
+              <textarea id="message" name="message" rows="5" class="field resize-y" placeholder="What are you building, and what does success look like?" required minlength="20" data-msg="Please add a short message." aria-describedby="err-message"></textarea>
+              <p id="err-message" class="field-error" data-error-for="message" aria-live="polite"></p>
+            </div>
+
+            <div>
+              <label class="flex items-start gap-3 text-sm text-muted">
+                <input type="checkbox" name="consent" class="mt-1 h-4 w-4 accent-[#9A5E28]" required data-msg="Please agree so we can reply to you." aria-describedby="err-consent">
+                <span>I agree that Yarrowtech may use these details to respond to my enquiry, as described in the <a href="privacy.html" class="link-underline text-fg">Privacy Policy</a>.</span>
+              </label>
+              <p id="err-consent" class="field-error" data-error-for="consent" aria-live="polite"></p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-6">
+              <button type="submit" class="btn btn-primary !px-8 !py-5 text-base" data-magnetic><span data-label>Send message</span> <span class="arrow" aria-hidden="true">→</span></button>
+              <p id="form-note" class="text-sm text-muted">Fields marked * are required.</p>
+            </div>
+          </form>
+
+          <div class="rounded-[1.5rem] border border-line p-10 sm:p-14" data-form-success hidden tabindex="-1" role="status">
+            <span class="grid h-14 w-14 place-items-center rounded-full bg-copper-600 text-white" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+            </span>
+            <h2 class="display-sm mt-8">Thank you<span data-success-name></span>.</h2>
+            <p class="lead mt-4">We’ve received your message and a member of our team will reply within one business day.</p>
+            <button type="button" class="btn btn-ghost mt-8" data-form-reset>Send another message</button>
+          </div>
+        </div>
+
+        <aside class="space-y-10 lg:col-span-4 lg:col-start-9" aria-label="Other ways to reach us">
+          <div data-reveal>
+            <h2 class="footer-heading">New projects</h2>
+            <a href="mailto:hello@yarrowtech.com" class="link-underline text-2xl font-medium tracking-tight">hello@yarrowtech.com</a>
+          </div>
+          <div data-reveal>
+            <h2 class="footer-heading">Product support</h2>
+            <a href="mailto:support@yarrowtech.com" class="link-underline text-2xl font-medium tracking-tight">support@yarrowtech.com</a>
+            <p class="mt-2 text-sm text-muted">For existing customers of Campus, Ledger, Pulse or Desk.</p>
+          </div>
+          <div data-reveal>
+            <h2 class="footer-heading">Careers</h2>
+            <a href="careers.html" class="link-underline text-2xl font-medium tracking-tight">See open roles →</a>
+          </div>
+          <div class="card p-8" data-reveal>
+            <h2 class="footer-heading">What happens next</h2>
+            <ol class="space-y-4 text-sm">
+              <li class="flex gap-4"><span class="font-mono text-accent">01</span><span>We reply within one business day to book a 30-minute call.</span></li>
+              <li class="flex gap-4"><span class="font-mono text-accent">02</span><span>We listen, ask questions and share relevant examples of our work.</span></li>
+              <li class="flex gap-4"><span class="font-mono text-accent">03</span><span>You receive a clear proposal with scope, timeline and cost.</span></li>
+            </ol>
+          </div>
+          <div data-reveal>
+            <h2 class="footer-heading">Hours</h2>
+            <p class="text-muted">Monday – Friday, 9:00 – 18:00<br>Remote-first, working with clients worldwide.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative overflow-hidden border-t border-line">
+    <div class="wrap pt-20 sm:pt-28">
+      <div class="grid gap-14 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <p class="eyebrow">Have a project in mind?</p>
+          <a href="contact.html" class="footer-cta display-lg mt-6 inline-block" data-cursor="Say hi">Let’s build <span class="serif-accent">what’s next</span> <span class="footer-cta__arrow" aria-hidden="true">↗</span></a>
+          <p class="mt-8"><a href="mailto:hello@yarrowtech.com" class="link-underline text-lg sm:text-xl">hello@yarrowtech.com</a></p>
+        </div>
+        <div class="grid grid-cols-2 gap-10 text-[0.95rem] sm:grid-cols-3 lg:col-span-5 lg:pt-4">
+          <div>
+            <h2 class="footer-heading">Company</h2>
+            <ul class="footer-list">
+              <li><a href="about.html">About</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Offerings</h2>
+            <ul class="footer-list">
+              <li><a href="services.html">Services</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="products.html#campus">Yarrow Campus</a></li>
+              <li><a href="products.html#pulse">Yarrow Pulse</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Follow</h2>
+            <ul class="footer-list">
+              <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="footer-wordmark mt-20 sm:mt-28" aria-hidden="true">yarrowtech</p>
+      <div class="flex flex-col gap-4 border-t border-line py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+        <p>© <span data-year>2026</span> Yarrowtech. All rights reserved.</p>
+        <ul class="flex flex-wrap gap-x-6 gap-y-2">
+          <li><a href="privacy.html" class="link-underline">Privacy Policy</a></li>
+          <li><a href="terms.html" class="link-underline">Terms of Service</a></li>
+          <li><a href="#top" class="link-underline">Back to top ↑</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
